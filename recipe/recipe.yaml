@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bioio-ome-zarr
-  version: "4.1.0"
+  version: "4.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/bioio_ome_zarr-${{ version }}.tar.gz
-  sha256: ddea8ee6ae8423229b7ce167ada8f41415edb360c351ab81884ab2881f3c3ef0
+  sha256: dd8b0f28ec2105512bdf467f937de6d75e4a0687af38211210e2bd7c6fabf9de
 
 build:
   number: 0
